@@ -1,0 +1,53 @@
+<!-- frontend/pages/commissioner.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Commissioner Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Commissioner Dashboard</h1>
+
+  <button onclick="connectWallet()">Connect Wallet</button>
+  <p id="walletAddress"></p>
+
+  <hr>
+
+  <section>
+    <h2>Set Voting Time</h2>
+    <label>Duration (seconds):</label>
+    <input type="number" id="duration" placeholder="e.g. 3600">
+    <button onclick="setVotingTime()">Start Voting</button>
+    <p id="votingTimeMsg"></p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Check Voting Status</h2>
+    <button onclick="checkVotingStatus()">Get Status</button>
+    <p id="votingStatusMsg"></p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Declare Result</h2>
+    <button onclick="declareResult()">Declare Winner</button>
+    <p id="resultMsg"></p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Emergency Stop</h2>
+    <button onclick="stopVoting()">Stop Voting</button>
+    <p id="emergencyMsg"></p>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+  <script src="./app.js"></script>
+  <script src="./commissioner.js"></script>
+</body>
+</html>

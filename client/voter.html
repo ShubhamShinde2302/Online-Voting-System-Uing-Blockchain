@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voter Portal</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="connectWalletBtn">Connect MetaMask Wallet</button>
+    <p id="walletStatus"></p>
+    <h1>Online Voting System - Voter Portal</h1>
+
+    <section id="registration">
+        <h2>Register as Voter</h2>
+        <form id="voterRegisterForm">
+            <label for="voterName">Name:</label>
+            <input type="text" id="voterName" required><br>
+
+            <label for="voterAge">Age:</label>
+            <input type="number" id="voterAge" required><br>
+
+            <label for="voterGender">Gender:</label>
+            <select id="voterGender">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select><br>
+
+            <button type="submit" id="registerBtn">Register</button>
+        </form>
+        <p id="registerMsg"></p>
+    </section>
+
+    <section id="voting">
+        <h2>Vote</h2>
+        <label for="voterId">Enter Your Voter ID:</label>
+        <input type="number" id="voterId" required><br>
+
+        <h3>Candidate List:</h3>
+        <ul id="candidateList"></ul>
+
+        <label for="candidateId">Candidate ID to Vote:</label>
+        <input type="number" id="candidateId"><br>
+
+        <button id="voteBtn">Vote</button>
+        <p id="voteMsg"></p>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

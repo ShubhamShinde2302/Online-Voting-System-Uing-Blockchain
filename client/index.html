@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blockchain Voting System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to the Voting System</h1>
+
+
+  <div class="container">
+    <button onclick="location.href='voter.html'">Voter Portal</button>
+    <button onclick="location.href='candidate.html'">Candidate Portal</button>
+    <button onclick="location.href='commissioner.html'">Commissioner Portal</button>
+  </div>
+
+  <div>
+    <section>
+      <h2>Declare Result</h2>
+          <button id="showWinnerBtn" onclick="showWinner()" disabled>Show Winner</button>
+          <div id="winnerDisplay"></div>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+  <script src="./app.js"></script>
+  <script src="./commissioner.js"></script>
+</body>
+</html>
