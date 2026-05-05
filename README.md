@@ -26,9 +26,9 @@ A secure, transparent, and tamper-proof electronic voting application built on t
 
 ## 📂 Project Structure
 
-As seen in `Backup Project.zip`:
+As seen in `Project.zip`:
 
-
+```text
 Project/
 ├── client/                 # Frontend files
 │   ├── index.html          # Main landing page
@@ -40,7 +40,8 @@ Project/
 │   └── style.css           # UI Styling
 └── contracts/
     └── Vote.sol            # Main Solidity smart contract
-
+```
+---
 ### ⚙️ Setup & Deployment
 
 #### 1. Smart Contract Deployment (Remix IDE)
