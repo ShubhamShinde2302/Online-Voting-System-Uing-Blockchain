@@ -28,7 +28,7 @@ A secure, transparent, and tamper-proof electronic voting application built on t
 
 As seen in `Backup Project.zip`:
 
-```text
+
 Project/
 ├── client/                 # Frontend files
 │   ├── index.html          # Main landing page
